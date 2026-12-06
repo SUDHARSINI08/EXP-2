@@ -2,12 +2,11 @@
 
 | **Name:** |SUDHARSINI M | **Reg. No.:** |26008701 |
 |---|---|---|---|
-| **Date:** | 11.11.26| **Batch / Section:** |26ODj121 |
+| **Date:** | 11.11.26| **Batch / Section:** |26ODJ121 |
 
 ---
 
 ## AIM
-
 To conduct load test on separately excited generators and to obtain the characteristics
 
 Apparatus Required:
@@ -44,8 +43,8 @@ Procedure
 5.   The motor is switched off by using DPST switch 1 after bringing all the rheostats to initial position.
 
 Procedure for Load test:
-
-1.   Connections are given as per the circuit diagram
+   
+1.    Connections are given as per the circuit diagram
 2.   The prime mover is started with the help of three point starter and it is made to run at rated speed when the generator is disconnected from the load by DPST switch 2.
 3.   By varying the generator field rheostat gradually, the rated voltage [Eg] is obtained.
 4.   The ammeter and voltmeter readings are observed at no load condition.
@@ -53,26 +52,25 @@ Procedure for Load test:
 6.   After tabulating all the readings the load is brought to its initial position.
 7.   The motor is switched off by using DPST switch 1 after bringing all the rheostats to initial position.
 
+Tabulation for Open Circuit Test
+Tabulation for Load Test:
+<img width="1425" height="648" alt="Screenshot 2026-10-17 084720" src="https://github.com/user-attachments/assets/7672597d-ee68-4cbc-a8fd-313313d6ff34" />
 
+Model graph:
+<img width="1392" height="430" alt="Screenshot 2026-10-17 090600" src="https://github.com/user-attachments/assets/fc0172b8-aebc-4af0-ba50-161bad8908a5" />
 
-### Tabulation for Open Circuit Test:
-<img width="600" height="600" alt="WhatsApp Image 2026-10-25 at 12 07 57" src="https://github.com/user-attachments/assets/7bfda941-4b1b-4028-bd50-cd48c6ad72b9" />
+Calculation: 
+<img width="305" height="231" alt="Screenshot 2026-10-17 092430" src="https://github.com/user-attachments/assets/ab1cdfa6-f6c1-4ef2-8076-dbacc81ca83a" />
 
-### Tabulation for Load Test:
-<img width="600" height="600" alt="WhatsApp Image 2026-10-24 at 10 04 19" src="https://github.com/user-attachments/assets/69f4a0f2-1b0a-410f-8a05-ac33dadfe542" />
+Tabulation for magnetization load characteristics:
+<img width="1155" height="656" alt="Screenshot 2026-10-17 084752" src="https://github.com/user-attachments/assets/4fd917fa-e133-481e-87d2-6024d9007c9a" />
+<img width="1132" height="637" alt="Screenshot 2026-10-17 084809" src="https://github.com/user-attachments/assets/b1862cd4-81ce-420c-bb8e-6478aa738736" />
 
-### Model Graph
-<img width="600" height="400" alt="WhatsApp Image 2026-10-25 at 12 07 58" src="https://github.com/user-attachments/assets/294fba87-b9d1-49f7-8aa8-4d42ed3a2012" />
-<img width="600" height="600" alt="WhatsApp Image 2026-10-25 at 12 07 58 (1)" src="https://github.com/user-attachments/assets/3c2524bc-9fc8-4261-bbd3-8a91d6d27fd0" />
+Model graph:
+<img width="745" height="305" alt="image" src="https://github.com/user-attachments/assets/872ad1a8-a78b-45eb-a7bc-bd98461b45ab" />
 
- ### Open Circuit Characteristics:
-<img width="1045" height="892" alt="WhatsApp Image 2026-10-25 at 12 21 30" src="https://github.com/user-attachments/assets/3b1ad63f-0990-4467-85a0-cbfb7188f24b" />
+Calculation:
+<img width="305" height="307" alt="image" src="https://github.com/user-attachments/assets/a5d306f6-2840-4928-9acd-d99d292e6cc4" />
 
-
- ### Load Characteristics:
-<img width="1920" height="1080" alt="Screenshot (14)" src="https://github.com/user-attachments/assets/4aa7d74a-a103-4780-a893-1d37d57b9421" />
-<img width="1920" height="1080" alt="Screenshot (15)" src="https://github.com/user-attachments/assets/32082688-ba5b-4212-8341-665b8ddc8a14" />
-
-
-## Result:
+Result:
 The load test on separately excited generators and to obtain the characteristics was verified.
